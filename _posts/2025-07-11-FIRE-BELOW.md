@@ -2,6 +2,8 @@
 layout: page
 title:  Fire & Below
 lang: en
+key: SOLsm
+capo: 4
 date:   2025-07-11 00:00:00 0000
 ep: 2
 permalink: /fire-below/
@@ -13,63 +15,66 @@ spotify-add-color: false # options: true (color of the player), false (greyish)
 spotify-size: small # options: small, large
 youtube-link: https://youtu.be/6bgw2X2HsxQ
 quote: "_I know a Street made of gold_"
-lyrics:
+lyrics: >-
+    [MIm LA DO SI (x2)]
 
-    I've broken my mind, am I right?
+    [MIm]I've broken my [LA]mind, am I right?
 
-    Can't see it, but I know I won't.
-    
-    I can't move it back where it belong.
-    
-    But I had to be strong, I had to be strong, I had to be strong
+    [DO]Can't see it, but I know [SI]I won't.
 
+    [MIm]I can't move it back [LA]where it belong.
 
-    I wish one day we'll return home
-
-    I know a Street made of gold
-
-    I watch in the fire and below, fire and below
-
-    I wish one day we'll return home
-
-    I know a Street made of gold
-
-    I watch in the fire and below, fire and below, fire and below, fire and below
+    [DO]But I had to [SI]be [MIm]strong,[LA DO] I had [SI]to be [MIm]strong,[LA DO] I had [SI]to be strong
 
 
-    I'VE BROKEN MY MIND, AM I RIGHT?
+    [MIm]I wish one [LA]day we'll return [DO]home
 
-    CAN'T SEE IT BUT I KNOW I WONT 
+    I know a [SI]Street made of [MIm]gold
 
-    CAN'T MOVE IT BACK WHERE IT BELONG
+    I watch in [LA]the fire and [DO]below, [SI]fire and below
 
-    BUT I HAD TO BE STRONG, I HAD TO BE STRONG
+    [MIm]I wish one [LA]day we'll return [DO]home
 
-    I WISH ONE DAY WE'LL RETURN HOME
+    I know a [SI]Street made of [MIm]gold
 
-    I KNOW A STREET MADE OF GOLD
-
-    I WATCH IN THE FIRE AND BELOW
-
-    I WISH ONE DAY WE'LL RETURN HOME
-
-    I KNOW A STREET MADE OF GOLD
-
-    I WATCH IN THE FIRE AND BELOW, FIRE AND BELOW
+    I watch in [LA]the fire and [DO]below, [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and below[MI FAsm DO]
 
 
-    I wish one day we'll return home
+    [MI]I'VE BROKEN MY [SI]MIND, AM I RIGHT?
 
-    I know a Street made of gold
+    [DOsm]CAN'T SEE IT BUT I [LA]KNOW I WONT
 
-    I watch in the fire and below, fire and below,
+    [MI]CAN'T MOVE IT BACK [SOLsm7]WHERE IT [DOsm]BELONG
 
-    I wish one day we'll return home
+    BUT I HAD TO [LA]BE [MI]STRONG,[SI DOsm] I HAD TO [LA]BE [MI]STRONG[SI DOsm LA]
 
-    I know a Street made of gold
+    [MI]I WISH ONE [SI]DAY WE'LL RETURN [DOsm]HOME
 
-    I watch in the fire and below, fire and below,
+    I KNOW A [LA]STREET MADE OF [MI]GOLD
 
-    fire and below, fire and below, fire and below, fire and below
+    I WATCH IN [SOLsm7]THE FIRE [DOsm]AND [LA]BELOW
+
+    [MI]I WISH ONE [SI]DAY WE'LL RETURN [DOsm]HOME
+
+    I KNOW A [LA]STREET MADE OF [MI]GOLD
+
+    I WATCH IN [SOLsm7]THE FIRE AND [DOsm]BELOW, [LA]FIRE AND [MI]BELOW[SI DOsm]
+
+
+    [MIm]I wish one [LA]day we'll return [DO]home
+
+    I know a [SI]Street made of [MIm]gold
+
+    I watch in [LA]the fire and [DO]below, [SI]fire and below,
+
+    [MIm]I wish one [LA]day we'll return [DO]home
+
+    I know a [SI]Street made of [MIm]gold
+
+    I watch in [LA]the fire and [DO]below, [SI]fire and [MIm]below,[LA DO]
+
+    [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below[LA DO SI]
+
+    [MIm LA DO SI (x2)]
 ---
 

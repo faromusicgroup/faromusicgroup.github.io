@@ -2,6 +2,8 @@
 layout: page
 title:  Rostro del Amor
 lang: es
+key: MI
+capo: 2
 date:   2025-12-24 00:00:00 0000
 ep: 4
 permalink: /rostro-del-amor/
@@ -13,84 +15,83 @@ spotify-add-color: false # options: true (color of the player), false (greyish)
 spotify-size: small # options: small, large
 youtube-link: https://youtu.be/S1RqTJlVyMc
 quote: "_Gloria al Señor, al rostro del Amor_"
-lyrics:
+lyrics: >-
+    ¿[RE]Cómo [LA]puede ser ver[SIm]dad
 
-    ¿Cómo puede ser verdad
+    que [SOL]bajo el [RE]cielo [LA]no se [SIm]da
 
-    que bajo el cielo no se da                      
+    otro [LA]hombre igual a [SOL]Él?[LA]
 
-    otro hombre igual a Él?              
+    ¿[RE]Cómo [LA]puede suce[SIm]der
 
-    ¿Cómo puede suceder
+    que de un [SOL]niño salga un [RE]rey
 
-    que de un niño salga un rey                 
-
-    el Mesías Salvador?
-
-
-    GLORIA AL SEÑOR
-
-    AL ROSTRO DEL AMOR 
-
-    GLORIA AL SEÑOR
-
-    AL ROSTRO DEL AMOR 
+    el Me[LA]sías Salva[SOL]dor?[LA]
 
 
-    ¿Quién podría imaginar,
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
 
-    que en Belén naciera               
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
 
-    el Redentor?                   
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
 
-    ¿Quién podría pensar
-
-    que la fuerza nos la dio                      
-
-    Jesucristo el Señor?
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
 
 
-    GLORIA AL SEÑOR
+    [RE]¿Quién po[LA]dría imagi[SIm]nar,
 
-    AL ROSTRO DEL AMOR
+    que en Be[SOL]lén na[RE]ciera
 
-    GLORIA AL SEÑOR
+    [LA]el Reden[SIm]tor?[SOL]
 
-    AL ROSTRO DEL AMOR
+    [RE]¿Quién po[LA]dría pen[SIm]sar
 
+    que la [SOL]fuerza nos la [RE]dio
 
-    ¿Cómo puede ser verdad
-
-    que en Tierra de Judá                
-
-    Dios niño está?                
-
-    ¿Cómo puede suceder
-
-    que en tierras de Belén                 
-
-    el Mesías va a nacer?
+    Jesu[LA]cristo el Se[SIm]ñor?[SOL LA]
 
 
-    GLORIA AL SEÑOR
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
 
-    AL ROSTRO DEL AMOR
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
 
-    GLORIA AL SEÑOR
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
 
-    AL ROSTRO DEL AMOR
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
 
 
-    GLORIA AL SEÑOR
+    ¿[RE]Cómo [LA]puede ser ver[SIm]dad
 
-    AL ROSTRO DEL AMOR
+    que en [SOL]Tierra de Ju[RE]dá
 
-    GLORIA AL SEÑOR
+    Dios [LA]niño es[SIm]tá?[SOL]
 
-    AL ROSTRO DEL AMOR
+    ¿[RE]Cómo [LA]puede suce[SIm]der
 
-    AL ROSTRO DEL AMOR
+    que en [SOL]tierras de Be[RE]lén
 
-    AL ROSTRO DEL AMOR
+    el Me[LA]sías va a na[SOL]cer?[LA]
+
+
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
+
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
+
+    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
+
+    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
+
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR
+
+    AL [LA]ROSTRO DEL A[MI]MOR
+
+    AL [LA]ROSTRO DEL A[MI]MOR
 ---
 

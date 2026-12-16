@@ -2,6 +2,8 @@
 layout: page
 title:  Estar Aquí
 lang: es
+key: DOs
+capo: 4
 date:   2025-10-17 00:00:00 0000
 ep: 3
 permalink: /estar-aqui/
@@ -14,64 +16,64 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/rBuBVWsBgrw
 quote: "_Solo deseo estar aquí, solamente junto a Ti_"
 lyrics: >-
-    [SOL]Eres la fuerza que empuja mi corazón
+    [LA]Eres la fuerza que empuja mi corazón
 
-    [DO]Tú eres la vida, mi roca de salva[MIm]ción
+    [RE]Tú eres la vida, mi roca de salva[FAsm]ción
 
-    Escúcha[RE]me y quédate conmigo
+    Escúcha[MI]me y quédate conmigo
 
-    [SOL]Eres consuelo, sustento en la tentación,
+    [LA]Eres consuelo, sustento en la tentación,
 
-    [DO]eres camino, destino de mi ora[MIm]ción
+    [RE]eres camino, destino de mi ora[FAsm]ción
 
-    Transfórma[RE]me, [SOL]ser de Ti tes[RE]tigo
-
-
-    [DO]QUE NO ME OL[RE]VIDE NUNCA [SOL]YO DE TI[MIm], [LAm]Y
-
-    QUE SI [RE]CAIGO SEPA [SOL]QUE ESTÁS A[MIm]HÍ[DO]
-
-    SOLO[RE] DESEO ESTAR A[SOL]QUÍ.[MIm DO]
-
-    SOL[RE]AMENTE JUNTO A [SOL]TI.
+    Transfórma[MI]me, [LA]ser de Ti tes[MI]tigo
 
 
-    [SOL RE MIm SIm DO SOL DO RE (x2)]
+    [RE]QUE NO ME OL[MI]VIDE NUNCA [LA]YO DE TI[FAsm], [SIm]Y
 
-    [SIm MIm DO RE SOL]
+    QUE SI [MI]CAIGO SEPA [LA]QUE ESTÁS A[FAsm]HÍ[RE]
 
+    SOLO[MI] DESEO ESTAR A[LA]QUÍ.[FAsm RE]
 
-    [SOL]Eres sentido que llena mi corazón,
-
-    [DO]Tú eres la llama que abrasa de puro amo[MIm]r,
-
-    Tú eres la [RE]luz, tu gracia me ilumina,
-
-    [SOL]Tú das la vida, regalo y precioso don,
-
-    [DO]eres mi Padre, mi todo y mi salvador.
-
-    [MIm]Y desde la c[RE]ruz, Tú [SOL]eres quien me i[RE]nspira
+    SOL[MI]AMENTE JUNTO A [LA]TI.
 
 
-    [DO]QUE NO ME OL[RE]VIDE NUNCA [SOL]YO DE TI[MIm], [LAm]Y
+    [LA MI FAsm DOsm RE LA RE MI (x2)]
 
-    QUE SI [RE]CAIGO SEPA [SOL]QUE ESTÁS A[MIm]HÍ[DO]
-
-    SOLO[RE] DESEO ESTAR A[SOL]QUÍ.[MIm DO]
-
-    SOL[RE]AMENTE JUNTO A [SOL]TI.
+    [DOsm FAsm RE MI LA]
 
 
-    [SOL RE MIm SIm DO SOL DO RE (x2)]
+    [LA]Eres sentido que llena mi corazón,
 
-    [MI FA SIb FA SOLm FA REm MIb SIb MIb FA REm SOLm MIb FA SIb]
+    [RE]Tú eres la llama que abrasa de puro amo[FAsm]r,
+
+    Tú eres la [MI]luz, tu gracia me ilumina,
+
+    [LA]Tú das la vida, regalo y precioso don,
+
+    [RE]eres mi Padre, mi todo y mi salvador.
+
+    [FAsm]Y desde la c[MI]ruz, Tú [LA]eres quien me i[MI]nspira
 
 
-    [MIb]Solo [FA]deseo estar [SIb]a[SOLm]quí
+    [RE]QUE NO ME OL[MI]VIDE NUNCA [LA]YO DE TI[FAsm], [SIm]Y
 
-    [MIb]Solo d[FA]eseo estar [SIb]aquí
+    QUE SI [MI]CAIGO SEPA [LA]QUE ESTÁS A[FAsm]HÍ[RE]
 
-    [DOm][FA]Solamente junto [SIb]a Ti.
+    SOLO[MI] DESEO ESTAR A[LA]QUÍ.[FAsm RE]
+
+    SOL[MI]AMENTE JUNTO A [LA]TI.
+
+
+    [LA MI FAsm DOsm RE LA RE MI (x2)]
+
+    [FAs SOL DO SOL LAm SOL MIm FA DO FA SOL MIm LAm FA SOL DO]
+
+
+    [FA]Solo [SOL]deseo estar [DO]a[LAm]quí
+
+    [FA]Solo d[SOL]eseo estar [DO]aquí
+
+    [REm][SOL]Solamente junto [DO]a Ti.
 ---
 

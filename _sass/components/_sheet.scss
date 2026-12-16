@@ -120,6 +120,15 @@
 				color: #c00000;
 				font-weight: 400;
 			}
+
+			// "Original key: Bb · capo 3" (song.js), above the chords.
+			&.show-chords[data-key-note]::before {
+				content: attr(data-key-note);
+				display: block;
+				margin-bottom: 3mm;
+				font-size: 8.5pt;
+				font-style: italic;
+			}
 		}
 
 		.song-credit {

@@ -2,6 +2,8 @@
 // or [LAm] (_includes/lyrics-text.html). Song pages: show/hide, transpose, and ABC / Do Re Mi notation, which defaults
 // to the song's language (`lang` in its front matter): ABC for English, Do Re Mi otherwise; show/hide, and a visitor's
 // notation per default, are remembered. The songbook: every song in its language's notation, or all in one.
+// A song with an original key (`key` and `capo` in its front matter: the written chords sound in that key with a capo on
+// that fret) names it next to the chords, with the fret that brings the chords as shown back to it.
 // The PDF button prints the sheet (_sass/components/_sheet.scss), with chords or lyrics only (#pdf-dialog).
 (function () {
   var controls = document.querySelector('.song-controls'); // chord controls (not on songs without chords)
@@ -9,6 +11,7 @@
   var book = !!document.querySelector('.songbook');
   var toggle = document.getElementById('chords-toggle'); // only on song pages with chords
   var stepsLabel = document.getElementById('chord-steps');
+  var keyNote = document.getElementById('key-note');
   var notationNote = document.querySelector('[data-lang][data-abc][data-doremi]'); // the songbook's note on notation
   var dialog = document.getElementById('pdf-dialog');
 
@@ -41,6 +44,8 @@
       chords: chords,
       original: chords.map(function (chord) { return chord.textContent; }),
       notation: !lyrics.lang || /^en/i.test(lyrics.lang) ? 'abc' : 'doremi',
+      originalKey: lyrics.dataset.key || '',
+      capo: Number(lyrics.dataset.capo) || 0,
       key: { letter: 0, pitch: 0, minor: false }
     };
     song.original.some(function (text) {
@@ -80,12 +85,28 @@
     });
   }
 
+  // "Bb · capo 3": the original key, spelled as written, and the capo that turns the chords as shown into it
+  // (none once they are in it; above the 7th fret it is easier to transpose).
+  function describeKey(song) {
+    var as = notation === 'lang' ? song.notation : notation;
+    var name = song.originalKey.replace(NOTE, function (m, syllable, letter, accidental) {
+      var note = parse(syllable, letter, accidental);
+      return spell(note.letter, note.pitch, as);
+    });
+    var fret = ((song.capo - steps) % 12 + 12) % 12;
+    return name + (fret && fret <= 7 ? ' · capo ' + fret : '');
+  }
+
   function showChords(on) {
     songs.forEach(function (song) { song.lyrics.classList.toggle('show-chords', on); });
   }
 
   function render() {
     songs.forEach(spellChords);
+    songs.forEach(function (song) { // printed above the chords (_sheet.scss)
+      if (song.originalKey) song.lyrics.dataset.keyNote = 'Original key: ' + describeKey(song);
+    });
+    if (keyNote) keyNote.textContent = describeKey(songs[0]);
     showChords(shown);
     if (controls) {
       controls.classList.toggle('show-chords', shown);

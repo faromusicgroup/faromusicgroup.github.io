@@ -4,7 +4,7 @@ title:  About us
 display-title: faro music group
 date:   2024-03-16 12:00:00 0000
 permalink: /about/
-featured-image: /images/other/banner.jpeg
+featured-image: /images/other/faro-equipo.png
 ---
 
     faro: vivir la fe 🙏

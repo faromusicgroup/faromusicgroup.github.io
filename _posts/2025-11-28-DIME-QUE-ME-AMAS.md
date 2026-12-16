@@ -2,6 +2,7 @@
 layout: page
 title:  Dime que me amas
 lang: es
+key: SIm
 date:   2025-11-26 00:00:00 0000
 ep: 4
 permalink: /dime-que-me-amas/
@@ -13,93 +14,92 @@ spotify-add-color: false # options: true (color of the player), false (greyish)
 spotify-size: small # options: small, large
 youtube-link: https://youtu.be/rj-DxAZjxkY
 quote: "_Hoy te pido oh mi Dios, dame tu callado amor_"
-lyrics:
+lyrics: >-
+    [SIm]Desde dentro de mi [LA]corazón,
 
-    Desde dentro de mi corazón,
-    
-    dejo aquí en tus manos todo tu don.                                     
+    [SIm]dejo aquí en tus manos to[LA]do tu don.
 
-    Hoy me doy cuenta de tu Amor,
-    
-    haz que no me olvide, oh mi Dios. 
+    [SIm]Hoy me doy cuenta de [LA]tu Amor,
 
-    Dime que me amas, Padre y Señor,
-    
-    y no te detengas hasta que lo crea.
+    [SIm]haz que no me olvide, oh [LA]mi Dios.
 
-    Dime que me cuidas, mi Dios,
-    
-    y que en cada prueba me pides mi amor.
+    [SIm]Dime que me amas, Padre [LA]y Señor,
 
-    Que de la cruz y en el cielo, en el firmamento,
-    
-    eres Tú Jesús, Tú mi norte cuando sopla el viento.
+    [SIm]y no te detengas hasta que [LA]lo crea.
 
+    [SIm]Dime que me cuidas, [LA]mi [SIm]Dios,
 
-    Y DEJAR QUE EL COLOR DEL CAMINO RESULTE EN TU HONOR, 
+    y que en cada prueba me pi[LA]des mi amor.
 
-    SI ES QUE EN TI MI SEÑOR, TODO COBRA UN SENTIDO EN TU AMOR, 
+    [MIm]Que de la [FAsm]cruz y en [SOL]el cielo, en [RE]el firma[FAsm]men[MIm]to,
 
-    Y DEJAR QUE SEAS TÚ, EL QUE GUÍE EN MIS PRUEBAS DE AMOR,
-
-    Y SI ALGUNA VEZ NO CREO Y ME HUNDO EN EL MAR, 
-
-    RESCÁTAME SEÑOR QUE EN TU AMOR YO QUIERO ESTAR
+    eres [FAsm]Tú Jesús, Tú [SOL]mi norte cuan[LA]do sopla el viento.
 
 
-    Hoy tu higuera ha dado en su sazón,
-    
-    hoy la viña ha dado en todo su don, 
+    Y DE[RE]JAR QUE EL [SOL]COLOR DEL [RE]CAMINO RESULTE EN [SOL]TU HONOR,
 
-    quién jamás lo iba decir,
-    
-    dando frutos buenos cientos o mil.
+    SI ES QUE [SIm]EN TI MI [FAsm7]SEÑOR, TO[SIm]DO COBRA UN SENTIDO EN [SOL]TU AMOR,
 
-    Que de la cruz y en el cielo, en el firmamento,
-    
-    eres Tú Jesús, Tú mi norte cuando sopla el viento.
+    Y DE[RE]JAR QUE SEAS [SOL]TÚ, EL QUE [SIm]GUÍE EN MIS PRUEBAS [SOL]DE AMOR,
+
+    Y SI AL[RE]GUNA VEZ NO CREO Y [FAsm7]ME HUNDO EN EL MAR,
+
+    RES[SIm]CÁTAME SEÑOR QUE EN [SOL]TU AMOR YO QUIE[SIm]RO [LA]ES[SIm]TAR[LA]
 
 
-    Y DEJAR QUE EL COLOR DEL CAMINO RESULTE EN TU HONOR, 
+    [SIm]Hoy tu higuera ha dado en [LA]su sa[SIm]zón,
 
-    SI ES QUE EN TI MI SEÑOR, TODO COBRA UN SENTIDO EN TU AMOR, 
+    hoy la viña ha dado en to[LA]do su don,
 
-    Y DEJAR QUE SEAS TÚ, EL QUE GUÍE EN MIS PRUEBAS DE AMOR,
+    [SOL]quién jamás lo i[RE]ba [FAsm7]decir,
 
-    Y SI ALGUNA VEZ NO CREO Y ME HUNDO EN EL MAR, 
+    [SIm]dando frutos buenos cien[LA]tos o mil.
 
-    RESCÁTAME SEÑOR QUE EN TU AMOR YO QUIERO ESTAR 
-                        
+    [MIm]Que de la [FAsm]cruz y en [SOL]el cielo, en [RE]el firma[FAsm]men[MIm]to,
 
-    Hoy te pido oh mi Dios, dame tu callado amor,
-    
-    que confíe que eres Tú, el Artista de mi luz.      
+    eres [FAsm]Tú Jesús, Tú [SOL]mi norte cuan[LA]do sopla el viento.
 
-    Hoy te pido oh mi Dios, dame tu callado amor,
-    
-    que confíe que eres Tú, el Artista de mi luz,
-    
-    el Artista de mi luz.                    
 
-    Hoy te pido oh mi Dios, dame tu callado amor,
-    
-    que confíe que eres Tú,
+    Y DE[RE]JAR QUE EL [SOL]COLOR DEL [RE]CAMINO RESULTE EN [SOL]TU HONOR,
 
-    Hoy te pido oh mi Dios, dame tu callado amor,
-    
-    que confíe que eres Tú el Artista de mi luz,
-    
+    SI ES QUE [SIm]EN TI MI [FAsm7]SEÑOR, TO[SIm]DO COBRA UN SENTIDO EN [SOL]TU AMOR,
+
+    Y DE[RE]JAR QUE SEAS [SOL]TÚ, EL QUE [SIm]GUÍE EN MIS PRUEBAS [SOL]DE AMOR,
+
+    Y SI AL[RE]GUNA VEZ NO CREO Y [FAsm7]ME HUNDO EN EL MAR,
+
+    RES[SIm]CÁTAME SEÑOR QUE EN [SOL]TU AMOR YO QUIE[SIm]RO [LA]ES[SIm]TAR[LA]
+
+
+    Hoy [SIm]te pido oh mi Dios, da[LA]me tu callado amor,
+
+    que con[SIm]fíe que eres Tú, el [LA]Artista de mi luz.
+
+    Hoy te [SOL]pido oh mi Dios, da[LA]me tu callado amor,
+
+    que con[RE]fíe que eres Tú, el [LA]Artista de mi luz,
+
+    el Artista de mi luz.
+
+    Hoy [SIm]te pido oh mi Dios, da[LA]me tu callado amor,
+
+    que con[SIm]fíe que eres Tú,
+
+    Hoy te [SOL]pido oh mi Dios, da[LA]me tu callado amor,
+
+    que con[RE]fíe que eres Tú el [LA]Artista de mi luz,
+
     el Artista de mi luz
 
 
-    Y DEJAR QUE EL COLOR DEL CAMINO RESULTE EN TU HONOR, 
+    Y DE[RE]JAR QUE EL [SOL]COLOR DEL [RE]CAMINO RESULTE EN [SOL]TU HONOR,
 
-    SI ES QUE EN TI MI SEÑOR, TODO COBRA UN SENTIDO EN TU AMOR, 
+    SI ES QUE [SIm]EN TI MI [FAsm7]SEÑOR, TO[SIm]DO COBRA UN SENTIDO EN [SOL]TU AMOR,
 
-    Y DEJAR QUE SEAS TÚ, EL QUE GUÍE EN MIS PRUEBAS DE AMOR,
+    Y DE[RE]JAR QUE SEAS [SOL]TÚ, EL QUE [SIm]GUÍE EN MIS PRUEBAS [SOL]DE AMOR,
 
-    Y SI ALGUNA VEZ NO CREO Y ME HUNDO EN EL MAR, 
+    Y SI AL[RE]GUNA VEZ NO CREO Y [FAsm7]ME HUNDO EN EL MAR,
 
-    RESCÁTAME SEÑOR QUE EN TU AMOR YO QUIERO ESTAR
+    RES[SIm]CÁTAME SEÑOR QUE EN [SOL]TU AMOR YO QUIE[SIm]RO [LA]ES[SIm]TAR[LA]
 ---
 

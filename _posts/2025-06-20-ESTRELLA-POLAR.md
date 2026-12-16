@@ -2,6 +2,8 @@
 layout: page
 title:  Estrella Polar
 lang: es
+key: MIb
+capo: 1
 date:   2025-06-20 00:00:00 0000
 ep: 1
 permalink: /estrella-polar/
@@ -14,34 +16,123 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/EGgzhzkpfvg
 quote: "_Desde el cielo serás_"
 lyrics: >-
-    [MI]Un nuevo día que co[LA]mienza
+    [RE]Un nuevo día que co[SOL]mienza
 
-    [DOsm]De la mano del A[SI]póstol caminar
+    [SIm]De la mano del A[LA]póstol caminar
 
-    [MI]De esta tierra pere[LA]grinos
+    [RE]De esta tierra pere[SOL]grinos
 
-    En [DOsm]busca de la única ver[SI]dad.
-
-
-    [MI]Cuando el sendero se hace [LA]largo, caigo
-
-    [DOsm]Avanzo a tientas en la os[SI]curidad
-
-    [MI]Pero Tu cruz que brilla a [LA]nuestro lado
+    En [SIm]busca de la única ver[LA]dad.
 
 
-    [FAsm]Amor hasta el extremo
+    [RE]Cuando el sendero se hace [SOL]largo, caigo
 
-    Es la [SOLsm7]luz de este misterio
+    [SIm]Avanzo a tientas en la os[LA]curidad
 
-    [LA]Es nuestra estrella po[SI]lar
+    [RE]Pero Tu cruz que brilla a [SOL]nuestro lado
+
+
+    [MIm]Amor hasta el extremo
+
+    Es la [FAsm7]luz de este misterio
+
+    [SOL]Es nuestra estrella po[LA]lar
+
+
+    QUIERO VOL[SOL]VER A DESPER[RE]TAR
+
+    [SIm]CUANTO TIEMPO HE PER[LA]DIDO SIN SA[SOL]BER
+
+    QUE TÚ AQUÍ ES[RE]TÁS
+
+    [SIm]TODOS LOS DÍAS HAS[LA]TA EL FINAL
+
+    [RE]TU CRUZ ES [SOL]ROCA FIRME
+
+    [SIm]ES EL FUEGO QUE [LA]NO SE APAGA
+
+    [RE]GUIA TU [SOL]PUEBLO QUE CA[SIm]MINA HACIA [LA]TI
+
+    [SOL]LUZ DE AYER Y [RE]HOY
+
+    [SIm]DESDE EL CIELO SE[LA]RÁS
+
+    [MIm]ESTRE[FAsm7]LLA PO[SOL LA]LAR
+
+
+    [RE]En el silencio encon[SOL]trarte
+
+    [SIm]Todas las cosas me [LA]hablan de Ti
+
+    [RE]Tu vives en lo pro[SOL]fundo
+
+    [SIm]Como un niño aprenderte a [LA]ver.
+
+
+    [RE]Dar lo que tienes, eso es [SOL]lo más grande
+
+    [SIm]Todo el esfuerzo su fru[LA]to dará
+
+    [RE]Entre caídas, entre [SOL]mil tropiezos
+
+    [MIm]Amor hasta el extremo
+
+    Es la [FAsm7]luz de este misterio
+
+    [SOL]Es nuestra estrella po[LA]lar
+
+
+    QUIERO VOL[SOL]VER A DESPER[RE]TAR
+
+    [SIm]CUANTO TIEMPO HE PER[LA]DIDO SIN SA[SOL]BER
+
+    QUE TÚ AQUÍ ES[RE]TÁS
+
+    [SIm]TODOS LOS DÍAS HAS[LA]TA EL FINAL
+
+    [RE]TU CRUZ ES [SOL]ROCA FIRME
+
+    [SIm]ES EL FUEGO QUE [LA]NO SE APAGA
+
+    [RE]GUIA TU [SOL]PUEBLO QUE CA[SIm]MINA HACIA [LA]TI
+
+    [SOL]LUZ DE AYER Y [RE]HOY
+
+    [SIm]DESDE EL CIELO SE[LA]RÁS
+
+
+    [SOL]OH, [LA]OH, [SIm]OH, [LA]OHHH (x4)
+
+    [SOL]LUZ DE AYER Y [RE]HOY
+
+    [SIm]DESDE EL CIELO SE[LA]RÁS
+
+
+    [MIm]ESTRE[FAsm7]LLA PO[SOL LA]LAR
+
+
+    [SOL]Oh, Cruz ben[RE]dita brilla [FAsm7 SIm]siempre (x4)
+
+
+    [RE]Cuando el sendero se hace [SOL]largo, caigo
+
+    [SIm]Avanzo a tientas en la os[LA]curidad
+
+    [RE]Pero Tu cruz que brilla a [SOL]nuestro lado
+
+
+    [MIm]Amor hasta el extremo
+
+    Es la [FAsm7]luz de este misterio
+
+    [SOL]Es nuestra estrella po[DO SI]lar
 
 
     QUIERO VOL[LA]VER A DESPER[MI]TAR
 
     [DOsm]CUANTO TIEMPO HE PER[SI]DIDO SIN SA[LA]BER
 
-    QUE TÚ AQUÍ ES[MI]TÁS
+    QUE TÚ AQUÍ E[MI]STÁS
 
     [DOsm]TODOS LOS DÍAS HAS[SI]TA EL FINAL
 
@@ -56,94 +147,5 @@ lyrics: >-
     [DOsm]DESDE EL CIELO SE[SI]RÁS
 
     [FAsm]ESTRE[SOLsm7]LLA PO[LA SI]LAR
-
-
-    [MI]En el silencio encon[LA]trarte
-
-    [DOsm]Todas las cosas me [SI]hablan de Ti
-
-    [MI]Tu vives en lo pro[LA]fundo
-
-    [DOsm]Como un niño aprenderte a [SI]ver.
-
-
-    [MI]Dar lo que tienes, eso es [LA]lo más grande
-
-    [DOsm]Todo el esfuerzo su fru[SI]to dará
-
-    [MI]Entre caídas, entre [LA]mil tropiezos
-
-    [FAsm]Amor hasta el extremo
-
-    Es la [SOLsm7]luz de este misterio
-
-    [LA]Es nuestra estrella po[SI]lar
-
-
-    QUIERO VOL[LA]VER A DESPER[MI]TAR
-
-    [DOsm]CUANTO TIEMPO HE PER[SI]DIDO SIN SA[LA]BER
-
-    QUE TÚ AQUÍ ES[MI]TÁS
-
-    [DOsm]TODOS LOS DÍAS HAS[SI]TA EL FINAL
-
-    [MI]TU CRUZ ES [LA]ROCA FIRME
-
-    [DOsm]ES EL FUEGO QUE [SI]NO SE APAGA
-
-    [MI]GUIA TU [LA]PUEBLO QUE CA[DOsm]MINA HACIA [SI]TI
-
-    [LA]LUZ DE AYER Y [MI]HOY
-
-    [DOsm]DESDE EL CIELO SE[SI]RÁS
-
-
-    [LA]OH, [SI]OH, [DOsm]OH, [SI]OHHH (x4)
-
-    [LA]LUZ DE AYER Y [MI]HOY
-
-    [DOsm]DESDE EL CIELO SE[SI]RÁS
-
-
-    [FAsm]ESTRE[SOLsm7]LLA PO[LA SI]LAR
-
-
-    [LA]Oh, Cruz ben[MI]dita brilla [SOLsm7 DOsm]siempre (x4)
-
-
-    [MI]Cuando el sendero se hace [LA]largo, caigo
-
-    [DOsm]Avanzo a tientas en la os[SI]curidad
-
-    [MI]Pero Tu cruz que brilla a [LA]nuestro lado
-
-
-    [FAsm]Amor hasta el extremo
-
-    Es la [SOLsm7]luz de este misterio
-
-    [LA]Es nuestra estrella po[RE DOs]lar
-
-
-    QUIERO VOL[SI]VER A DESPER[FAs]TAR
-
-    [MIbm]CUANTO TIEMPO HE PER[DOs]DIDO SIN SA[SI]BER
-
-    QUE TÚ AQUÍ E[FAs]STÁS
-
-    [MIbm]TODOS LOS DÍAS HAS[DOs]TA EL FINAL
-
-    [FAs]TU CRUZ ES [SI]ROCA FIRME
-
-    [MIbm]ES EL FUEGO QUE [DOs]NO SE APAGA
-
-    [FAs]GUIA TU [SI]PUEBLO QUE CA[MIbm]MINA HACIA [DOs]TI
-
-    [SI]LUZ DE AYER Y [FAs]HOY
-
-    [MIbm]DESDE EL CIELO SE[DOs]RÁS
-
-    [SOLsm]ESTRE[SIbm7]LLA PO[SI DOs]LAR
 ---
 

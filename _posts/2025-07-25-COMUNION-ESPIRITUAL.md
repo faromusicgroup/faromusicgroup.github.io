@@ -2,6 +2,7 @@
 layout: page
 title:  Comunión Espiritual
 lang: es
+key: RE
 credit: Oración de San Alfonso María de Ligorio
 date:   2025-07-25 00:00:00 0000
 ep: 2
@@ -15,56 +16,56 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/ci8lvbXk55U
 quote: "_No permitas que jamás me aparte de Ti_"
 lyrics: >-
-    Creo [SOL]Jesús mío,
+    Creo [RE]Jesús mío,
 
-    que estáis [DO]realmente presente
+    que estáis [SOL]realmente presente
 
-    en el [MIm]Santísimo Sacramento del [DO]altar.
-
-
-    Os amo [DO]sobre todas las cosas
-
-    y deseo [RE]recibiros en mi alma.
+    en el [SIm]Santísimo Sacramento del [SOL]altar.
 
 
-    Pero como [MIm]ahora no puedo recibiros [DO]ya,
+    Os amo [SOL]sobre todas las cosas
 
-    ve[MIm]nid a [DO]mí al menos [SOL]espiritual[SIm7]mente,
-
-    a [MIm]mi cora[DO]zón y como si [SOL]ya os hubiese [SIm7]recibido
-
-    os [MIm]abra[DO]zo y [SOL]me uno del to[SIm7]do a Ti
+    y deseo [LA]recibiros en mi alma.
 
 
-    [MIm]Señor, no [DO]permitas que [RE]jamás me aparte [MIm]de [DO]Ti,[SOL][SIm7] me aparte [MIm]de [DO]Ti[RE]
+    Pero como [SIm]ahora no puedo recibiros [SOL]ya,
+
+    ve[SIm]nid a [SOL]mí al menos [RE]espiritual[FAsm7]mente,
+
+    a [SIm]mi cora[SOL]zón y como si [RE]ya os hubiese [FAsm7]recibido
+
+    os [SIm]abra[SOL]zo y [RE]me uno del to[FAsm7]do a Ti
 
 
-    Creo [SOL]Jesús mío,
-
-    que estáis [DO]realmente presente
-
-    en el [MIm]Santísimo Sacramento del [DO]altar.
+    [SIm]Señor, no [SOL]permitas que [LA]jamás me aparte [SIm]de [SOL]Ti,[RE][FAsm7] me aparte [SIm]de [SOL]Ti[LA]
 
 
-    Os amo [DO]sobre todas las cosas
+    Creo [RE]Jesús mío,
 
-    y deseo [RE]recibiros en mi alma.
+    que estáis [SOL]realmente presente
 
-
-    Pero como [MIm]ahora no puedo recibiros [DO]ya,
-
-    ve[MIm]nid a [DO]mí al menos [SOL]espiritual[SIm7]mente,
-
-    a [MIm]mi cora[DO]zón y como si [SOL]ya os hubiese [SIm7]recibido
-
-    os [MIm]abra[DO]zo y [SOL]me uno del to[SIm7]do a Ti
+    en el [SIm]Santísimo Sacramento del [SOL]altar.
 
 
-    [MIm]Señor, no [DO]permitas que [RE]jamás me aparte [MIm]de [DO]Ti,[SOL][SIm7] me aparte [MIm]de [DO]Ti[RE]
+    Os amo [SOL]sobre todas las cosas
+
+    y deseo [LA]recibiros en mi alma.
 
 
-    [DO]Señor, no permitas [RE]que jamás,
+    Pero como [SIm]ahora no puedo recibiros [SOL]ya,
 
-    [DO]Señor, no permitas [RE]que jamás me a[SOL]parte [SIm7]de [DO]Ti.[SOL][SIm7][DO]
+    ve[SIm]nid a [SOL]mí al menos [RE]espiritual[FAsm7]mente,
+
+    a [SIm]mi cora[SOL]zón y como si [RE]ya os hubiese [FAsm7]recibido
+
+    os [SIm]abra[SOL]zo y [RE]me uno del to[FAsm7]do a Ti
+
+
+    [SIm]Señor, no [SOL]permitas que [LA]jamás me aparte [SIm]de [SOL]Ti,[RE][FAsm7] me aparte [SIm]de [SOL]Ti[LA]
+
+
+    [SOL]Señor, no permitas [LA]que jamás,
+
+    [SOL]Señor, no permitas [LA]que jamás me a[RE]parte [FAsm7]de [SOL]Ti.[RE][FAsm7][SOL]
 ---
 

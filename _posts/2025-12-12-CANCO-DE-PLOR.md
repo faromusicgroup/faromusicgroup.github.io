@@ -2,6 +2,7 @@
 layout: page
 title:  Cançó de plor
 lang: ca
+key: LA
 date:   2025-12-12 00:00:00 0000
 ep: 4
 permalink: /canco-de-plor/
@@ -13,104 +14,103 @@ spotify-add-color: false # options: true (color of the player), false (greyish)
 spotify-size: small # options: small, large
 youtube-link: https://youtu.be/_tFyGUrbojw
 quote: "_Tant me fa el meu camí mentre estiguis a la fi_"
-lyrics:
+lyrics: >-
+    [LA]Cançó de [SIm7]plor, uns [MI]ulls que obren al [LA]món
 
-    Cançó de plor, uns ulls que obren al món 
+    [SIm7]D'ençà dels seus ca[RE]mins, que no es fan [MI]sols.
 
-    D'ençà dels seus camins, que no es fan sols.
+    [LA]Un llit de [SIm7]flors estre[MI]na al meu cos[FAsm]tat
 
-    Un llit de flors estrena al meu costat
-
-    i sé que tu m'esperaves. 
-
-
-    Tant me fa el meu camí 
-
-    mentre estiguis a la fi (2)
+    i [RE]sé que [SIm7]tu m'espera[MI]ves.
 
 
-    PETITA FLOR QUE HA NASCUT 
+    [REm]Tant me fa el meu ca[LA]mí
 
-    ÉS EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
-
-    ÉS CEL CAMÍ, VINGUT DE PROP,
-
-    DE PROP I LLUNY, DEL SEU AMOR,
-
-    I SEURE AMB ELL, CONVIURE AMB ELL
-
-    I VIURE EN ELL I CREURE EN ELL, 
-
-    QUE UN DIA JO M'ACOSTARÉ
-
-    I VEURÀS ELS ÀNGELS 
-
-    JUNTS CANTANT A DÉU. 
+    mentre es[FAsm]tiguis a la [MI]fi (2)
 
 
-    Un floc de neu, coets al seu voltant,
+    [FAsm]PETITA FLOR QUE HA NASCUT
 
-    I sé que tu m'esperaves. 
+    ÉS [RE]EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
 
+    ÉS [LA]CEL CAMÍ, VINGUT DE PROP,
 
-    Tant me fa el meu camí 
+    DE [MI]PROP I LLUNY, DEL SEU [DOs]AMOR,
 
-    mentre estiguis a la fi (2)
+    I [RE]SEURE AMB ELL, CONVIURE AMB [MI]ELL
 
+    I [LA]VIURE EN ELL I CREURE EN ELL,
 
-    PETITA FLOR QUE HA NASCUT 
+    QUE UN [MI]DIA JO M'ACOSTARÉ
 
-    ÉS EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
+    I [SOL]VEURÀS ELS ÀNGELS
 
-    ÉS CEL CAMÍ, VINGUT DE PROP,
-
-    DE PROP I LLUNY, DEL SEU AMOR,
-
-    I SEURE AMB ELL, CONVIURE AMB ELL
-
-    I VIURE EN ELL I CREURE EN ELL, 
-
-    QUE UN DIA JO M'ACOSTARÉ
-
-    I VEURÀS ELS ÀNGELS 
-
-    JUNTS CANTANT A DÉU. 
+    JUNTS CANTANT A [MI]DÉU.
 
 
-    Cada plor, cada riu,
+    [LA]Un floc [SIm7]de neu, coets [MI]al seu vol[FAsm]tant,
 
-    És la llum que somriu,
-
-    Ple de foc d'un estel 
-
-    L'escalfor de l'hivern.
-
-    
-    Cada flor, cada riu,
-
-    És la llum que somriu,
-
-    Ple de foc d'un estel 
-
-    L'escalfor de l'hivern.
+    I [RE]sé que [SIm7]tu m'espera[MI]ves.
 
 
-    PETITA FLOR QUE HA NASCUT 
+    [REm]Tant me fa el meu ca[LA]mí
 
-    ÉS EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
+    mentre es[FAsm]tiguis a la [MI]fi (2)
 
-    ÉS CEL CAMÍ, VINGUT DE PROP,
 
-    DE PROP I LLUNY, DEL SEU AMOR,
+    [FAsm]PETITA FLOR QUE HA NASCUT
 
-    I SEURE AMB ELL, CONVIURE AMB ELL
+    ÉS [RE]EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
 
-    I VIURE EN ELL I CREURE EN ELL, 
+    ÉS [LA]CEL CAMÍ, VINGUT DE PROP,
 
-    QUE UN DIA JO M'ACOSTARÉ
+    DE [MI]PROP I LLUNY, DEL SEU [DOs]AMOR,
 
-    I VEURÀS ELS ÀNGELS 
+    I [RE]SEURE AMB ELL, CONVIURE AMB [MI]ELL
 
-    JUNTS CANTANT A DÉU.
+    I [LA]VIURE EN ELL I CREURE EN ELL,
+
+    QUE UN [MI]DIA JO M'ACOSTARÉ
+
+    I [SOL]VEURÀS ELS ÀNGELS
+
+    JUNTS CANTANT A [MI]DÉU.
+
+
+    Cada [FAsm]plor, cada [RE]riu,
+
+    És la [MI]llum que [DOsm7]somriu,
+
+    Ple de [FAsm]foc d'un [RE]estel
+
+    L'escal[MI]for de l'[DOs]hivern.
+
+
+    Cada [FAsm]flor, cada [RE]riu,
+
+    És la [MI]llum que [DOsm7]somriu,
+
+    Ple de [FAsm]foc d'un [RE]estel
+
+    L'escal[MI]for de l'[DOs]hivern.
+
+
+    [FAsm]PETITA FLOR QUE HA NASCUT
+
+    ÉS [RE]EL SEU CRIT, ÉS DOLÇ, ÉS SUAU,
+
+    ÉS [LA]CEL CAMÍ, VINGUT DE PROP,
+
+    DE [MI]PROP I LLUNY, DEL SEU [DOs]AMOR,
+
+    I [RE]SEURE AMB ELL, CONVIURE AMB [MI]ELL
+
+    I [LA]VIURE EN ELL I CREURE EN ELL,
+
+    QUE UN [MI]DIA JO M'ACOSTARÉ
+
+    I [SOL]VEURÀS ELS ÀNGELS
+
+    JUNTS CANTANT A [MI]DÉU.
 ---
 

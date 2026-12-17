@@ -48,6 +48,11 @@ Each song is a post in `_posts/`. In its front matter:
   chord, e.g. `key: SIb` or `key: DOsm`. Write the chords in that key. Next to
   the chords the page shows "Original key: Sib", which stays the same when
   transposing; the printed sheet and the songbook show it above the chords.
+- Key changes: where a part of the song moves to another key, put `[key: LA]`
+  on its own line before it (or right before a chord, e.g.
+  `below[key: SOLs][SOLs LAsm MI]`), and `[key: …]` again where it goes back.
+  It never shows; it only makes the chords of that part keep the right names
+  when transposing (F#m in La, not Gbm).
 - `credit:` (optional): a source line shown under the lyrics, e.g.
   `credit: Oración de San Alfonso María de Ligorio`.
 

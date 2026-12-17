@@ -3,7 +3,8 @@
 // to the song's language (`lang` in its front matter): ABC for English, Do Re Mi otherwise; show/hide, and a visitor's
 // notation per default, are remembered. The songbook: every song in its language's notation, or all in one.
 // A song with an original key (`key` in its front matter, the key its chords are written in) names it next to the
-// chords; it stays the same when transposing.
+// chords; it stays the same when transposing. Chords are named in their key: the song's, or from a key change on, a
+// line [key: LA] in the lyrics that never shows.
 // The PDF button prints the sheet (_sass/components/_sheet.scss), with chords or lyrics only (#pdf-dialog).
 (function () {
   var controls = document.querySelector('.song-controls'); // chord controls (not on songs without chords)
@@ -20,7 +21,8 @@
   var NOTE = /(?:(DO|Do|RE|Re|MI|Mi|FA|Fa|SOL|Sol|LA|La|SI|Si)(?!dd|ug)|([A-G]))(#|b|s(?!us))?/g;
   var LETTERS = 'CDEFGAB', SYLLABLES = ['Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si'], NATURAL = [0, 2, 4, 5, 7, 9, 11];
   var SHARPS = 'C C# D D# E F F# G G# A A# B'.split(' '), FLATS = 'C Db D Eb E F Gb G Ab A Bb B'.split(' ');
-  var TONIC = { major: 'CDDEEFFGAABB', minor: 'CCDEEFFGGABB' }; // letter of each key by pitch: Db, Eb, Ab, Bb / C#m, G#m
+  var FIND = new RegExp(NOTE.source); // the first note
+  var TONIC = 'CDDEEFFGAABB'; // the letter of the major key on each pitch, spelled the usual way: Db, Eb, F#, Ab, Bb
 
   // A written note: its letter (0 = C … 6 = B) and pitch (0 = C … 11 = B).
   function parse(syllable, letter, accidental) {
@@ -28,34 +30,47 @@
     return { letter: i, pitch: (NATURAL[i] + (accidental === 'b' ? 11 : accidental ? 1 : 0)) % 12 };
   }
 
-  // One song's lyrics, prepared once. A line of only chords (an instrumental part) shows and hides with the chords,
-  // with the blank line after it; a word with chords never breaks at a chord when a long line wraps, and its chords
-  // wrap along with it. The song's key is its first chord, and its default notation comes from its language.
+  // A key written like a chord (SIb, DOsm, F#m) as the major scale its chords are named in: for a minor key, its
+  // relative major's (C#m: E).
+  function scaleOf(key) {
+    var m = FIND.exec(key), note = parse(m[1], m[2], m[3]);
+    return /^m(?!aj)/.test(key.slice(m.index + m[0].length))
+      ? { letter: (note.letter + 2) % 7, pitch: (note.pitch + 3) % 12 } : note;
+  }
+
+  // One song's lyrics, prepared once. Each chord's key is the song's (`key` in its front matter, else its first chord),
+  // or that of the last key change before it, [key: LA], which is taken out (with its line, if it has one to itself).
+  // A line of only chords (an instrumental part) shows and hides with the chords, with the blank line after it; a word
+  // with chords never breaks at a chord when a long line wraps, and its chords wrap along with it. The song's default
+  // notation comes from its language.
   function Song(lyrics) {
+    var key = lyrics.dataset.key || '', keys = [];
     lyrics.innerHTML = lyrics.innerHTML
+      .replace(/<span class="chord">([^<]*)<\/span>/g, function (span, text) {
+        var change = /^\s*key:\s*(.*?)\s*$/i.exec(text);
+        if (change) {
+          if (FIND.test(change[1])) key = change[1];
+          return '\0'; // taken out next
+        }
+        if (!key && FIND.test(text)) key = text;
+        keys.push(key);
+        return span;
+      })
+      .replace(/^[ \t]*\0[ \t]*\n|\0/gm, '')
       .replace(/^(?:[ \t]*<span class="chord">[^<]*<\/span>)+[ \t]*(?:\n|$)\n*/gm, '<span class="chord-line">$&</span>')
       .replace(/(?:[^\s<>]|<span class="chord">[^<]*<\/span>)+/g, function (word) {
         var chordsOnly = /^(?:<span class="chord">[^<]*<\/span>)+$/.test(word);
         return word.indexOf('<span') < 0 || chordsOnly ? word : '<span class="chord-word">' + word + '</span>';
       });
     var chords = [].slice.call(lyrics.querySelectorAll('.chord'));
-    var song = {
+    return {
       lyrics: lyrics,
       chords: chords,
       original: chords.map(function (chord) { return chord.textContent; }),
+      scales: keys.map(function (key) { return key ? scaleOf(key) : { letter: 0, pitch: 0 }; }),
       notation: !lyrics.lang || /^en/i.test(lyrics.lang) ? 'abc' : 'doremi',
-      originalKey: lyrics.dataset.key || '',
-      key: { letter: 0, pitch: 0, minor: false }
+      originalKey: lyrics.dataset.key || ''
     };
-    song.original.some(function (text) {
-      var m = new RegExp(NOTE.source).exec(text);
-      if (m) {
-        song.key = parse(m[1], m[2], m[3]);
-        song.key.minor = /^m(?!aj)/.test(text.slice(m.index + m[0].length));
-      }
-      return m;
-    });
-    return song;
   }
 
   var songs = [].map.call(document.querySelectorAll('.lyrics'), Song);
@@ -70,16 +85,27 @@
     return as === 'doremi' ? SYLLABLES[LETTERS.indexOf(name[0])] + name.slice(1) : name;
   }
 
-  // Every note's letter moves as much as the key's, so chords keep their spelling (E/G# in C → F#/A# in D),
-  // and the new key is spelled the usual way (Bb, not A#).
+  // A note on pitch p, named in a key (the letter and pitch of its major scale): as in the scale when the scale has it;
+  // if not, flat for a major chord (Bb, Eb, Ab: borrowed chords) and sharp for a minor one (C#m, F#m, G#m), but F# in
+  // keys without flats, and Ebm, Bbm in keys without sharps.
+  function nameIn(p, scale, minor, as) {
+    var degree = NATURAL.indexOf((p - scale.pitch + 12) % 12);
+    if (degree >= 0) return spell((scale.letter + degree) % 7, p, as);
+    var tonic = spell(scale.letter, scale.pitch), flat = /b|^F$/.test(tonic), sharp = !flat && tonic !== 'C';
+    var named = (minor ? (p === 3 || p === 10) && !sharp : p !== 6 || flat) ? FLATS[p] : SHARPS[p];
+    return spell(LETTERS.indexOf(named[0]), p, as);
+  }
+
+  // Every chord is named from its sound in its key, however it was written. As written, a key keeps its spelling
+  // (a section in C# stays in C#); transposed, it is spelled the usual way (Bb, not A#).
   function spellChords(song) {
     var as = notation === 'lang' ? song.notation : notation;
-    var tonic = TONIC[song.key.minor ? 'minor' : 'major'][(song.key.pitch + steps + 12) % 12];
-    var shift = LETTERS.indexOf(tonic) - song.key.letter + 7;
     song.chords.forEach(function (chord, i) {
-      chord.textContent = song.original[i].replace(NOTE, function (m, syllable, letter, accidental) {
-        var note = parse(syllable, letter, accidental);
-        return spell((note.letter + shift) % 7, (note.pitch + steps + 12) % 12, as);
+      var pitch = (song.scales[i].pitch + steps + 12) % 12;
+      var scale = { pitch: pitch, letter: steps ? LETTERS.indexOf(TONIC[pitch]) : song.scales[i].letter };
+      chord.textContent = song.original[i].replace(NOTE, function (m, syllable, letter, accidental, at, text) {
+        var p = (parse(syllable, letter, accidental).pitch + steps + 12) % 12;
+        return nameIn(p, scale, /^(?:m(?!aj)|dim|[º°])/.test(text.slice(at + m.length)), as);
       });
     });
   }

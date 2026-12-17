@@ -127,6 +127,8 @@ lyrics: >-
     [LAb]Es nuestra estrella po[REb DO]lar
 
 
+    [key: FA]
+
     QUIERO VOL[SIb]VER A DESPER[FA]TAR
 
     [REm]CUANTO TIEMPO HE PER[DO]DIDO SIN SA[SIb]BER

@@ -81,6 +81,8 @@ lyrics: >-
     AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
 
 
+    [key: FAs]
+
     [FAs]GLO[LAsm]RIA AL SE[SI]ÑOR[FAs]
 
     AL [SI]ROSTRO [DOs]DEL A[FAs]MOR

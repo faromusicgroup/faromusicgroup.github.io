@@ -36,7 +36,7 @@ lyrics: >-
 
     I know a [REs]Street made of [SOLsm]gold
 
-    I watch in [DOs]the fire and [MI]below, [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and below[SOLs LAsm MI]
+    I watch in [DOs]the fire and [MI]below, [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and below[key: SOLs][SOLs LAsm MI]
 
 
     [SOLs]I'VE BROKEN MY [REs]MIND, AM I RIGHT?
@@ -59,6 +59,8 @@ lyrics: >-
 
     I WATCH IN [DOm7]THE FIRE AND [FAm]BELOW, [DOs]FIRE AND [SOLs]BELOW[REs FAm]
 
+
+    [key: SOLsm]
 
     [SOLsm]I wish one [DOs]day we'll return [MI]home
 

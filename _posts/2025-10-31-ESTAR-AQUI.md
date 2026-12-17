@@ -66,13 +66,13 @@ lyrics: >-
 
     [REb LAb SIbm FAm SOLb REb SOLb LAb (x2)]
 
-    [SIb SI MI SI REbm SI LAbm LA MI LA SI LAbm REbm LA SI MI]
+    [SIb][key: MI][SI MI SI DOsm SI SOLsm LA MI LA SI SOLsm DOsm LA SI MI]
 
 
-    [LA]Solo [SI]deseo estar [MI]a[REbm]quí
+    [LA]Solo [SI]deseo estar [MI]a[DOsm]quí
 
     [LA]Solo d[SI]eseo estar [MI]aquí
 
-    [SOLbm][SI]Solamente junto [MI]a Ti.
+    [FAsm][SI]Solamente junto [MI]a Ti.
 ---
 

@@ -2,8 +2,7 @@
 layout: page
 title:  No storm shall break
 lang: en
-key: DOs
-capo: 1
+key: REb
 date:   2025-09-18 00:00:00 0000
 ep: 3
 permalink: /no-storm-shall-break/
@@ -16,124 +15,124 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/O6erhK91_7o
 quote: "_No storm shall break what He promised to be sealed_"
 lyrics: >-
-    [DO LAm REm SOL (x2)]
+    [REb SIbm MIbm LAb (x2)]
 
-    He [DO]leaves the [LAm]shore,
+    He [REb]leaves the [SIbm]shore,
 
-    The [REm]sail is [SOL]raised.
+    The [MIbm]sail is [LAb]raised.
 
-    His [DO]eyes on [LAm]more
+    His [REb]eyes on [SIbm]more
 
-    Than [REm]passing [SOL]beside you.
+    Than [MIbm]passing [LAb]beside you.
 
-    He [DO]walks with [LAm]grace,
+    He [REb]walks with [SIbm]grace,
 
-    Not [REm]just [SOL]alone
+    Not [MIbm]just [LAb]alone
 
-    But [MI]led by [LAm]faith
+    But [FA]led by [SIbm]faith
 
-    To [FA]build a [SOL]home.
-
-
-    She [DO]stands, his [LAm]star,
-
-    With [REm]hands [SOL]in a prayer.
-
-    Her [DO]dress in [LAm]white
-
-    The [REm]truth in [SOL]the Higher
-
-    A [MI]vow [LAm]begun
-
-    With [FA]will and [SOL]desire
-
-    Two [MI]hearts [LAm]made one
-
-    In [FA]His loving [SOL]arms.
+    To [SOLb]build a [LAb]home.
 
 
-    [DO]NO STORM SHALL [MIm]BREAK
+    She [REb]stands, his [SIbm]star,
 
-    WHAT HE [FA]PROMISED TO [SOL]BE SEALED
+    With [MIbm]hands [LAb]in a prayer.
 
-    [DO]THOUGH WINDS MAY [MIm]SHAKE,
+    Her [REb]dress in [SIbm]white
 
-    THEIR [FA]LOVE IS [SOL]REAL.
+    The [MIbm]truth in [LAb]the Higher
 
-    THEY [MI]WALK THROUGH THE [LAm]FIRE,
+    A [FA]vow [SIbm]begun
 
-    THROUGH [FA]JOY AND THE [SOL]PAIN
+    With [SOLb]will and [LAb]desire
 
-    WITH [MI]GRACE [LAm]ENTIRE,
+    Two [FA]hearts [SIbm]made one
 
-    THEIR [FA]STEPS WILL [SOL]REMAIN.
-
-
-    Their [DO]house is [LAm]stone,
-
-    Not [REm]sand [SOL]or a drift.
-
-    Where [DO]He is [LAm]known,
-
-    Their [REm]souls will [SOL]lift.
-
-    They [MI]plant the [LAm]cross
-
-    In [FA]soil made [SOL]for true
-
-    And [MI]count [LAm]no loss
-
-    [FA]For all [SOL]is gain[DO]
+    In [SOLb]His loving [LAb]arms.
 
 
-    [DO]NO STORM SHALL [MIm]BREAK
+    [REb]NO STORM SHALL [FAm]BREAK
 
-    WHAT HE [FA]PROMISED TO [SOL]BE SEALED
+    WHAT HE [SOLb]PROMISED TO [LAb]BE SEALED
 
-    [DO]THOUGH WINDS MAY [MIm]SHAKE,
+    [REb]THOUGH WINDS MAY [FAm]SHAKE,
 
-    THEIR [FA]LOVE IS [SOL]REAL.
+    THEIR [SOLb]LOVE IS [LAb]REAL.
 
-    THEY [MI]WALK THROUGH THE [LAm]FIRE,
+    THEY [FA]WALK THROUGH THE [SIbm]FIRE,
 
-    THROUGH [FA]JOY AND THE [SOL]PAIN
+    THROUGH [SOLb]JOY AND THE [LAb]PAIN
 
-    WITH [MI]GRACE [LAm]ENTIRE,
+    WITH [FA]GRACE [SIbm]ENTIRE,
 
-    THEIR [FA]STEPS WILL [SOL]REMAIN.
-
-
-    So go, dear [DO]friends,
-
-    With heart made [REm]wide.
-
-    Let [MIm]love never [FA]end,
-
-    Let it grow and [DO]guide.
-
-    The path is [MIm]long,
-
-    But you shall see, that with [LAm]Christ you’re stronger than [FA]I,
-
-    Stronger than [DO]I,[MIm LAm FA] Stronger than [DO]I,[MIm LAm FA] stronger than [DO]you,[MIm LAm FA]
-
-    stronger than [SOL]you,
+    THEIR [SOLb]STEPS WILL [LAb]REMAIN.
 
 
-    [DO]NO STORM SHALL [MIm]BREAK
+    Their [REb]house is [SIbm]stone,
 
-    WHAT HE [FA]PROMISED TO [SOL]BE SEALED
+    Not [MIbm]sand [LAb]or a drift.
 
-    [DO]THOUGH WINDS MAY [MIm]SHAKE,
+    Where [REb]He is [SIbm]known,
 
-    THEIR [FA]LOVE IS [SOL]REAL.
+    Their [MIbm]souls will [LAb]lift.
 
-    THEY [MI]WALK THROUGH THE [LAm]FIRE,
+    They [FA]plant the [SIbm]cross
 
-    THROUGH [FA]JOY AND THE [SOL]PAIN
+    In [SOLb]soil made [LAb]for true
 
-    WITH [MI]GRACE [LAm]ENTIRE,
+    And [FA]count [SIbm]no loss
 
-    THEIR [FA]STEPS WILL [SOL]REMAIN.
+    [SOLb]For all [LAb]is gain[REb]
+
+
+    [REb]NO STORM SHALL [FAm]BREAK
+
+    WHAT HE [SOLb]PROMISED TO [LAb]BE SEALED
+
+    [REb]THOUGH WINDS MAY [FAm]SHAKE,
+
+    THEIR [SOLb]LOVE IS [LAb]REAL.
+
+    THEY [FA]WALK THROUGH THE [SIbm]FIRE,
+
+    THROUGH [SOLb]JOY AND THE [LAb]PAIN
+
+    WITH [FA]GRACE [SIbm]ENTIRE,
+
+    THEIR [SOLb]STEPS WILL [LAb]REMAIN.
+
+
+    So go, dear [REb]friends,
+
+    With heart made [MIbm]wide.
+
+    Let [FAm]love never [SOLb]end,
+
+    Let it grow and [REb]guide.
+
+    The path is [FAm]long,
+
+    But you shall see, that with [SIbm]Christ you’re stronger than [SOLb]I,
+
+    Stronger than [REb]I,[FAm SIbm SOLb] Stronger than [REb]I,[FAm SIbm SOLb] stronger than [REb]you,[FAm SIbm SOLb]
+
+    stronger than [LAb]you,
+
+
+    [REb]NO STORM SHALL [FAm]BREAK
+
+    WHAT HE [SOLb]PROMISED TO [LAb]BE SEALED
+
+    [REb]THOUGH WINDS MAY [FAm]SHAKE,
+
+    THEIR [SOLb]LOVE IS [LAb]REAL.
+
+    THEY [FA]WALK THROUGH THE [SIbm]FIRE,
+
+    THROUGH [SOLb]JOY AND THE [LAb]PAIN
+
+    WITH [FA]GRACE [SIbm]ENTIRE,
+
+    THEIR [SOLb]STEPS WILL [LAb]REMAIN.
 ---
 

@@ -59,7 +59,7 @@ permalink: /songbook/
       <h3>{{ post.title }}</h3>
       <p>{{ post.date | date: "%B %Y" }}</p>
     </header>
-    {% include lyrics-text.html lyrics=post.lyrics lang=post.lang key=post.key capo=post.capo %}
+    {% include lyrics-text.html lyrics=post.lyrics lang=post.lang key=post.key %}
     {% if post.credit %}<p class="song-credit">{{ post.credit }}</p>{% endif %}
   </article>
   {% endfor %}

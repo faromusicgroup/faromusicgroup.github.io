@@ -3,7 +3,6 @@ layout: page
 title:  Estrella Polar
 lang: es
 key: MIb
-capo: 1
 date:   2025-06-20 00:00:00 0000
 ep: 1
 permalink: /estrella-polar/
@@ -16,136 +15,136 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/EGgzhzkpfvg
 quote: "_Desde el cielo serás_"
 lyrics: >-
-    [RE]Un nuevo día que co[SOL]mienza
+    [MIb]Un nuevo día que co[LAb]mienza
 
-    [SIm]De la mano del A[LA]póstol caminar
+    [DOm]De la mano del A[SIb]póstol caminar
 
-    [RE]De esta tierra pere[SOL]grinos
+    [MIb]De esta tierra pere[LAb]grinos
 
-    En [SIm]busca de la única ver[LA]dad.
+    En [DOm]busca de la única ver[SIb]dad.
 
 
-    [RE]Cuando el sendero se hace [SOL]largo, caigo
+    [MIb]Cuando el sendero se hace [LAb]largo, caigo
 
-    [SIm]Avanzo a tientas en la os[LA]curidad
+    [DOm]Avanzo a tientas en la os[SIb]curidad
 
-    [RE]Pero Tu cruz que brilla a [SOL]nuestro lado
+    [MIb]Pero Tu cruz que brilla a [LAb]nuestro lado
 
 
-    [MIm]Amor hasta el extremo
+    [FAm]Amor hasta el extremo
 
-    Es la [FAsm7]luz de este misterio
+    Es la [SOLm7]luz de este misterio
 
-    [SOL]Es nuestra estrella po[LA]lar
+    [LAb]Es nuestra estrella po[SIb]lar
 
 
-    QUIERO VOL[SOL]VER A DESPER[RE]TAR
+    QUIERO VOL[LAb]VER A DESPER[MIb]TAR
 
-    [SIm]CUANTO TIEMPO HE PER[LA]DIDO SIN SA[SOL]BER
+    [DOm]CUANTO TIEMPO HE PER[SIb]DIDO SIN SA[LAb]BER
 
-    QUE TÚ AQUÍ ES[RE]TÁS
+    QUE TÚ AQUÍ ES[MIb]TÁS
 
-    [SIm]TODOS LOS DÍAS HAS[LA]TA EL FINAL
+    [DOm]TODOS LOS DÍAS HAS[SIb]TA EL FINAL
 
-    [RE]TU CRUZ ES [SOL]ROCA FIRME
+    [MIb]TU CRUZ ES [LAb]ROCA FIRME
 
-    [SIm]ES EL FUEGO QUE [LA]NO SE APAGA
+    [DOm]ES EL FUEGO QUE [SIb]NO SE APAGA
 
-    [RE]GUIA TU [SOL]PUEBLO QUE CA[SIm]MINA HACIA [LA]TI
+    [MIb]GUIA TU [LAb]PUEBLO QUE CA[DOm]MINA HACIA [SIb]TI
 
-    [SOL]LUZ DE AYER Y [RE]HOY
+    [LAb]LUZ DE AYER Y [MIb]HOY
 
-    [SIm]DESDE EL CIELO SE[LA]RÁS
+    [DOm]DESDE EL CIELO SE[SIb]RÁS
 
-    [MIm]ESTRE[FAsm7]LLA PO[SOL LA]LAR
+    [FAm]ESTRE[SOLm7]LLA PO[LAb SIb]LAR
 
 
-    [RE]En el silencio encon[SOL]trarte
+    [MIb]En el silencio encon[LAb]trarte
 
-    [SIm]Todas las cosas me [LA]hablan de Ti
+    [DOm]Todas las cosas me [SIb]hablan de Ti
 
-    [RE]Tu vives en lo pro[SOL]fundo
+    [MIb]Tu vives en lo pro[LAb]fundo
 
-    [SIm]Como un niño aprenderte a [LA]ver.
+    [DOm]Como un niño aprenderte a [SIb]ver.
 
 
-    [RE]Dar lo que tienes, eso es [SOL]lo más grande
+    [MIb]Dar lo que tienes, eso es [LAb]lo más grande
 
-    [SIm]Todo el esfuerzo su fru[LA]to dará
+    [DOm]Todo el esfuerzo su fru[SIb]to dará
 
-    [RE]Entre caídas, entre [SOL]mil tropiezos
+    [MIb]Entre caídas, entre [LAb]mil tropiezos
 
-    [MIm]Amor hasta el extremo
+    [FAm]Amor hasta el extremo
 
-    Es la [FAsm7]luz de este misterio
+    Es la [SOLm7]luz de este misterio
 
-    [SOL]Es nuestra estrella po[LA]lar
+    [LAb]Es nuestra estrella po[SIb]lar
 
 
-    QUIERO VOL[SOL]VER A DESPER[RE]TAR
+    QUIERO VOL[LAb]VER A DESPER[MIb]TAR
 
-    [SIm]CUANTO TIEMPO HE PER[LA]DIDO SIN SA[SOL]BER
+    [DOm]CUANTO TIEMPO HE PER[SIb]DIDO SIN SA[LAb]BER
 
-    QUE TÚ AQUÍ ES[RE]TÁS
+    QUE TÚ AQUÍ ES[MIb]TÁS
 
-    [SIm]TODOS LOS DÍAS HAS[LA]TA EL FINAL
+    [DOm]TODOS LOS DÍAS HAS[SIb]TA EL FINAL
 
-    [RE]TU CRUZ ES [SOL]ROCA FIRME
+    [MIb]TU CRUZ ES [LAb]ROCA FIRME
 
-    [SIm]ES EL FUEGO QUE [LA]NO SE APAGA
+    [DOm]ES EL FUEGO QUE [SIb]NO SE APAGA
 
-    [RE]GUIA TU [SOL]PUEBLO QUE CA[SIm]MINA HACIA [LA]TI
+    [MIb]GUIA TU [LAb]PUEBLO QUE CA[DOm]MINA HACIA [SIb]TI
 
-    [SOL]LUZ DE AYER Y [RE]HOY
+    [LAb]LUZ DE AYER Y [MIb]HOY
 
-    [SIm]DESDE EL CIELO SE[LA]RÁS
+    [DOm]DESDE EL CIELO SE[SIb]RÁS
 
 
-    [SOL]OH, [LA]OH, [SIm]OH, [LA]OHHH (x4)
+    [LAb]OH, [SIb]OH, [DOm]OH, [SIb]OHHH (x4)
 
-    [SOL]LUZ DE AYER Y [RE]HOY
+    [LAb]LUZ DE AYER Y [MIb]HOY
 
-    [SIm]DESDE EL CIELO SE[LA]RÁS
+    [DOm]DESDE EL CIELO SE[SIb]RÁS
 
 
-    [MIm]ESTRE[FAsm7]LLA PO[SOL LA]LAR
+    [FAm]ESTRE[SOLm7]LLA PO[LAb SIb]LAR
 
 
-    [SOL]Oh, Cruz ben[RE]dita brilla [FAsm7 SIm]siempre (x4)
+    [LAb]Oh, Cruz ben[MIb]dita brilla [SOLm7 DOm]siempre (x4)
 
 
-    [RE]Cuando el sendero se hace [SOL]largo, caigo
+    [MIb]Cuando el sendero se hace [LAb]largo, caigo
 
-    [SIm]Avanzo a tientas en la os[LA]curidad
+    [DOm]Avanzo a tientas en la os[SIb]curidad
 
-    [RE]Pero Tu cruz que brilla a [SOL]nuestro lado
+    [MIb]Pero Tu cruz que brilla a [LAb]nuestro lado
 
 
-    [MIm]Amor hasta el extremo
+    [FAm]Amor hasta el extremo
 
-    Es la [FAsm7]luz de este misterio
+    Es la [SOLm7]luz de este misterio
 
-    [SOL]Es nuestra estrella po[DO SI]lar
+    [LAb]Es nuestra estrella po[REb DO]lar
 
 
-    QUIERO VOL[LA]VER A DESPER[MI]TAR
+    QUIERO VOL[SIb]VER A DESPER[FA]TAR
 
-    [DOsm]CUANTO TIEMPO HE PER[SI]DIDO SIN SA[LA]BER
+    [REm]CUANTO TIEMPO HE PER[DO]DIDO SIN SA[SIb]BER
 
-    QUE TÚ AQUÍ E[MI]STÁS
+    QUE TÚ AQUÍ E[FA]STÁS
 
-    [DOsm]TODOS LOS DÍAS HAS[SI]TA EL FINAL
+    [REm]TODOS LOS DÍAS HAS[DO]TA EL FINAL
 
-    [MI]TU CRUZ ES [LA]ROCA FIRME
+    [FA]TU CRUZ ES [SIb]ROCA FIRME
 
-    [DOsm]ES EL FUEGO QUE [SI]NO SE APAGA
+    [REm]ES EL FUEGO QUE [DO]NO SE APAGA
 
-    [MI]GUIA TU [LA]PUEBLO QUE CA[DOsm]MINA HACIA [SI]TI
+    [FA]GUIA TU [SIb]PUEBLO QUE CA[REm]MINA HACIA [DO]TI
 
-    [LA]LUZ DE AYER Y [MI]HOY
+    [SIb]LUZ DE AYER Y [FA]HOY
 
-    [DOsm]DESDE EL CIELO SE[SI]RÁS
+    [REm]DESDE EL CIELO SE[DO]RÁS
 
-    [FAsm]ESTRE[SOLsm7]LLA PO[LA SI]LAR
+    [SOLm]ESTRE[LAm7]LLA PO[SIb DO]LAR
 ---
 

@@ -3,7 +3,6 @@ layout: page
 title:  Rostro del Amor
 lang: es
 key: MI
-capo: 2
 date:   2025-12-24 00:00:00 0000
 ep: 4
 permalink: /rostro-del-amor/
@@ -16,82 +15,82 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/S1RqTJlVyMc
 quote: "_Gloria al Señor, al rostro del Amor_"
 lyrics: >-
-    ¿[RE]Cómo [LA]puede ser ver[SIm]dad
+    ¿[MI]Cómo [SI]puede ser ver[DOsm]dad
 
-    que [SOL]bajo el [RE]cielo [LA]no se [SIm]da
+    que [LA]bajo el [MI]cielo [SI]no se [DOsm]da
 
-    otro [LA]hombre igual a [SOL]Él?[LA]
+    otro [SI]hombre igual a [LA]Él?[SI]
 
-    ¿[RE]Cómo [LA]puede suce[SIm]der
+    ¿[MI]Cómo [SI]puede suce[DOsm]der
 
-    que de un [SOL]niño salga un [RE]rey
+    que de un [LA]niño salga un [MI]rey
 
-    el Me[LA]sías Salva[SOL]dor?[LA]
-
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
-
-
-    [RE]¿Quién po[LA]dría imagi[SIm]nar,
-
-    que en Be[SOL]lén na[RE]ciera
-
-    [LA]el Reden[SIm]tor?[SOL]
-
-    [RE]¿Quién po[LA]dría pen[SIm]sar
-
-    que la [SOL]fuerza nos la [RE]dio
-
-    Jesu[LA]cristo el Se[SIm]ñor?[SOL LA]
-
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
-
-
-    ¿[RE]Cómo [LA]puede ser ver[SIm]dad
-
-    que en [SOL]Tierra de Ju[RE]dá
-
-    Dios [LA]niño es[SIm]tá?[SOL]
-
-    ¿[RE]Cómo [LA]puede suce[SIm]der
-
-    que en [SOL]tierras de Be[RE]lén
-
-    el Me[LA]sías va a na[SOL]cer?[LA]
-
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
-
-    [RE]GLO[FAsm]RIA AL SE[SOL]ÑOR[RE]
-
-    AL [SOL]ROSTRO [LA]DEL A[RE]MOR[LA]
+    el Me[SI]sías Salva[LA]dor?[SI]
 
 
     [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
 
-    AL [LA]ROSTRO [SI]DEL A[MI]MOR
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
 
     [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
 
-    AL [LA]ROSTRO [SI]DEL A[MI]MOR
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
 
-    AL [LA]ROSTRO DEL A[MI]MOR
 
-    AL [LA]ROSTRO DEL A[MI]MOR
+    [MI]¿Quién po[SI]dría imagi[DOsm]nar,
+
+    que en Be[LA]lén na[MI]ciera
+
+    [SI]el Reden[DOsm]tor?[LA]
+
+    [MI]¿Quién po[SI]dría pen[DOsm]sar
+
+    que la [LA]fuerza nos la [MI]dio
+
+    Jesu[SI]cristo el Se[DOsm]ñor?[LA SI]
+
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
+
+
+    ¿[MI]Cómo [SI]puede ser ver[DOsm]dad
+
+    que en [LA]Tierra de Ju[MI]dá
+
+    Dios [SI]niño es[DOsm]tá?[LA]
+
+    ¿[MI]Cómo [SI]puede suce[DOsm]der
+
+    que en [LA]tierras de Be[MI]lén
+
+    el Me[SI]sías va a na[LA]cer?[SI]
+
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
+
+    [MI]GLO[SOLsm]RIA AL SE[LA]ÑOR[MI]
+
+    AL [LA]ROSTRO [SI]DEL A[MI]MOR[SI]
+
+
+    [FAs]GLO[LAsm]RIA AL SE[SI]ÑOR[FAs]
+
+    AL [SI]ROSTRO [DOs]DEL A[FAs]MOR
+
+    [FAs]GLO[LAsm]RIA AL SE[SI]ÑOR[FAs]
+
+    AL [SI]ROSTRO [DOs]DEL A[FAs]MOR
+
+    AL [SI]ROSTRO DEL A[FAs]MOR
+
+    AL [SI]ROSTRO DEL A[FAs]MOR
 ---
 

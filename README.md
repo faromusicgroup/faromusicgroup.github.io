@@ -44,12 +44,10 @@ Each song is a post in `_posts/`. In its front matter:
   Write them in Do Re Mi (`[FA]`, `[SIb]`, `[FA#m]`, songbook-style `[FAsm]`) or
   ABC (`[F]`, `[Bb]`, `[F#m]`). A line of only chords is an instrumental part:
   `[SOL RE MIm DO (x2)]`. Songs without chords simply show the lyrics.
-- `key:` and `capo:` (optional): the song's original key (as recorded) and the
-  capo fret at which the written chords sound in it, e.g. chords written in Sol
-  for a song recorded in Sib: `key: SIb` and `capo: 3` (leave out `capo:` when
-  the chords are written in the original key). Next to the chords the page shows
-  "Original key: Sib · capo 3", and the capo follows the transposition; the
-  printed sheet and the songbook show it above the chords.
+- `key:` (optional): the song's original key (as recorded), written like a
+  chord, e.g. `key: SIb` or `key: DOsm`. Write the chords in that key. Next to
+  the chords the page shows "Original key: Sib", which stays the same when
+  transposing; the printed sheet and the songbook show it above the chords.
 - `credit:` (optional): a source line shown under the lyrics, e.g.
   `credit: Oración de San Alfonso María de Ligorio`.
 

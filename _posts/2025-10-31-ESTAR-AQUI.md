@@ -2,8 +2,7 @@
 layout: page
 title:  Estar Aquí
 lang: es
-key: DOs
-capo: 4
+key: REb
 date:   2025-10-17 00:00:00 0000
 ep: 3
 permalink: /estar-aqui/
@@ -16,64 +15,64 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/rBuBVWsBgrw
 quote: "_Solo deseo estar aquí, solamente junto a Ti_"
 lyrics: >-
-    [LA]Eres la fuerza que empuja mi corazón
+    [REb]Eres la fuerza que empuja mi corazón
 
-    [RE]Tú eres la vida, mi roca de salva[FAsm]ción
+    [SOLb]Tú eres la vida, mi roca de salva[SIbm]ción
 
-    Escúcha[MI]me y quédate conmigo
+    Escúcha[LAb]me y quédate conmigo
 
-    [LA]Eres consuelo, sustento en la tentación,
+    [REb]Eres consuelo, sustento en la tentación,
 
-    [RE]eres camino, destino de mi ora[FAsm]ción
+    [SOLb]eres camino, destino de mi ora[SIbm]ción
 
-    Transfórma[MI]me, [LA]ser de Ti tes[MI]tigo
-
-
-    [RE]QUE NO ME OL[MI]VIDE NUNCA [LA]YO DE TI[FAsm], [SIm]Y
-
-    QUE SI [MI]CAIGO SEPA [LA]QUE ESTÁS A[FAsm]HÍ[RE]
-
-    SOLO[MI] DESEO ESTAR A[LA]QUÍ.[FAsm RE]
-
-    SOL[MI]AMENTE JUNTO A [LA]TI.
+    Transfórma[LAb]me, [REb]ser de Ti tes[LAb]tigo
 
 
-    [LA MI FAsm DOsm RE LA RE MI (x2)]
+    [SOLb]QUE NO ME OL[LAb]VIDE NUNCA [REb]YO DE TI[SIbm], [MIbm]Y
 
-    [DOsm FAsm RE MI LA]
+    QUE SI [LAb]CAIGO SEPA [REb]QUE ESTÁS A[SIbm]HÍ[SOLb]
 
+    SOLO[LAb] DESEO ESTAR A[REb]QUÍ.[SIbm SOLb]
 
-    [LA]Eres sentido que llena mi corazón,
-
-    [RE]Tú eres la llama que abrasa de puro amo[FAsm]r,
-
-    Tú eres la [MI]luz, tu gracia me ilumina,
-
-    [LA]Tú das la vida, regalo y precioso don,
-
-    [RE]eres mi Padre, mi todo y mi salvador.
-
-    [FAsm]Y desde la c[MI]ruz, Tú [LA]eres quien me i[MI]nspira
+    SOL[LAb]AMENTE JUNTO A [REb]TI.
 
 
-    [RE]QUE NO ME OL[MI]VIDE NUNCA [LA]YO DE TI[FAsm], [SIm]Y
+    [REb LAb SIbm FAm SOLb REb SOLb LAb (x2)]
 
-    QUE SI [MI]CAIGO SEPA [LA]QUE ESTÁS A[FAsm]HÍ[RE]
-
-    SOLO[MI] DESEO ESTAR A[LA]QUÍ.[FAsm RE]
-
-    SOL[MI]AMENTE JUNTO A [LA]TI.
+    [FAm SIbm SOLb LAb REb]
 
 
-    [LA MI FAsm DOsm RE LA RE MI (x2)]
+    [REb]Eres sentido que llena mi corazón,
 
-    [FAs SOL DO SOL LAm SOL MIm FA DO FA SOL MIm LAm FA SOL DO]
+    [SOLb]Tú eres la llama que abrasa de puro amo[SIbm]r,
+
+    Tú eres la [LAb]luz, tu gracia me ilumina,
+
+    [REb]Tú das la vida, regalo y precioso don,
+
+    [SOLb]eres mi Padre, mi todo y mi salvador.
+
+    [SIbm]Y desde la c[LAb]ruz, Tú [REb]eres quien me i[LAb]nspira
 
 
-    [FA]Solo [SOL]deseo estar [DO]a[LAm]quí
+    [SOLb]QUE NO ME OL[LAb]VIDE NUNCA [REb]YO DE TI[SIbm], [MIbm]Y
 
-    [FA]Solo d[SOL]eseo estar [DO]aquí
+    QUE SI [LAb]CAIGO SEPA [REb]QUE ESTÁS A[SIbm]HÍ[SOLb]
 
-    [REm][SOL]Solamente junto [DO]a Ti.
+    SOLO[LAb] DESEO ESTAR A[REb]QUÍ.[SIbm SOLb]
+
+    SOL[LAb]AMENTE JUNTO A [REb]TI.
+
+
+    [REb LAb SIbm FAm SOLb REb SOLb LAb (x2)]
+
+    [SIb SI MI SI REbm SI LAbm LA MI LA SI LAbm REbm LA SI MI]
+
+
+    [LA]Solo [SI]deseo estar [MI]a[REbm]quí
+
+    [LA]Solo d[SI]eseo estar [MI]aquí
+
+    [SOLbm][SI]Solamente junto [MI]a Ti.
 ---
 

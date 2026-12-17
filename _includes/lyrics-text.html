@@ -1,3 +1,3 @@
 {% comment %} A song's lyrics with its inline chords ([Am], or songbook-style \[LAm]) as hidden spans: include.lyrics, include.lang,
-  and include.key / include.capo (the original key, and the fret where a capo makes the written chords sound in it) {% endcomment %}
-<pre class="lyrics"{% if include.lang %} lang="{{ include.lang }}"{% endif %}{% if include.key %} data-key="{{ include.key }}" data-capo="{{ include.capo | default: 0 }}"{% endif %}>{{ include.lyrics | replace: '\[', '[' | replace: '[', '<span class="chord">' | replace: ']', '</span>' }}</pre>
+  and include.key (the original key, which the chords are written in) {% endcomment %}
+<pre class="lyrics"{% if include.lang %} lang="{{ include.lang }}"{% endif %}{% if include.key %} data-key="{{ include.key }}"{% endif %}>{{ include.lyrics | replace: '\[', '[' | replace: '[', '<span class="chord">' | replace: ']', '</span>' }}</pre>

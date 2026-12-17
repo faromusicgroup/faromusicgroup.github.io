@@ -28,7 +28,7 @@
 </div>
 {% include pdf-dialog.html title="Download PDF" note="Chords print in the key and notation chosen on the page." songbook=true %}
 {% endif %}
-{% include lyrics-text.html lyrics=page.lyrics lang=page.lang key=page.key capo=page.capo %}
+{% include lyrics-text.html lyrics=page.lyrics lang=page.lang key=page.key %}
 {% if page.credit %}<p class="song-credit">{{ page.credit }}</p>{% endif %}
 <script src="{{ site.baseurl }}/assets/js/qrcode-generator-2.0.4.js"></script>
 <script src="{{ site.baseurl }}/assets/js/song.js"></script>

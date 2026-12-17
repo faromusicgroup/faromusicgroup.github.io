@@ -3,7 +3,6 @@ layout: page
 title:  Fire & Below
 lang: en
 key: SOLsm
-capo: 4
 date:   2025-07-11 00:00:00 0000
 ep: 2
 permalink: /fire-below/
@@ -16,65 +15,65 @@ spotify-size: small # options: small, large
 youtube-link: https://youtu.be/6bgw2X2HsxQ
 quote: "_I know a Street made of gold_"
 lyrics: >-
-    [MIm LA DO SI (x2)]
+    [SOLsm DOs MI REs (x2)]
 
-    [MIm]I've broken my [LA]mind, am I right?
+    [SOLsm]I've broken my [DOs]mind, am I right?
 
-    [DO]Can't see it, but I know [SI]I won't.
+    [MI]Can't see it, but I know [REs]I won't.
 
-    [MIm]I can't move it back [LA]where it belong.
+    [SOLsm]I can't move it back [DOs]where it belong.
 
-    [DO]But I had to [SI]be [MIm]strong,[LA DO] I had [SI]to be [MIm]strong,[LA DO] I had [SI]to be strong
-
-
-    [MIm]I wish one [LA]day we'll return [DO]home
-
-    I know a [SI]Street made of [MIm]gold
-
-    I watch in [LA]the fire and [DO]below, [SI]fire and below
-
-    [MIm]I wish one [LA]day we'll return [DO]home
-
-    I know a [SI]Street made of [MIm]gold
-
-    I watch in [LA]the fire and [DO]below, [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and below[MI FAsm DO]
+    [MI]But I had to [REs]be [SOLsm]strong,[DOs MI] I had [REs]to be [SOLsm]strong,[DOs MI] I had [REs]to be strong
 
 
-    [MI]I'VE BROKEN MY [SI]MIND, AM I RIGHT?
+    [SOLsm]I wish one [DOs]day we'll return [MI]home
 
-    [DOsm]CAN'T SEE IT BUT I [LA]KNOW I WONT
+    I know a [REs]Street made of [SOLsm]gold
 
-    [MI]CAN'T MOVE IT BACK [SOLsm7]WHERE IT [DOsm]BELONG
+    I watch in [DOs]the fire and [MI]below, [REs]fire and below
 
-    BUT I HAD TO [LA]BE [MI]STRONG,[SI DOsm] I HAD TO [LA]BE [MI]STRONG[SI DOsm LA]
+    [SOLsm]I wish one [DOs]day we'll return [MI]home
 
-    [MI]I WISH ONE [SI]DAY WE'LL RETURN [DOsm]HOME
+    I know a [REs]Street made of [SOLsm]gold
 
-    I KNOW A [LA]STREET MADE OF [MI]GOLD
-
-    I WATCH IN [SOLsm7]THE FIRE [DOsm]AND [LA]BELOW
-
-    [MI]I WISH ONE [SI]DAY WE'LL RETURN [DOsm]HOME
-
-    I KNOW A [LA]STREET MADE OF [MI]GOLD
-
-    I WATCH IN [SOLsm7]THE FIRE AND [DOsm]BELOW, [LA]FIRE AND [MI]BELOW[SI DOsm]
+    I watch in [DOs]the fire and [MI]below, [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and below[SOLs LAsm MI]
 
 
-    [MIm]I wish one [LA]day we'll return [DO]home
+    [SOLs]I'VE BROKEN MY [REs]MIND, AM I RIGHT?
 
-    I know a [SI]Street made of [MIm]gold
+    [FAm]CAN'T SEE IT BUT I [DOs]KNOW I WONT
 
-    I watch in [LA]the fire and [DO]below, [SI]fire and below,
+    [SOLs]CAN'T MOVE IT BACK [DOm7]WHERE IT [FAm]BELONG
 
-    [MIm]I wish one [LA]day we'll return [DO]home
+    BUT I HAD TO [DOs]BE [SOLs]STRONG,[REs FAm] I HAD TO [DOs]BE [SOLs]STRONG[REs FAm DOs]
 
-    I know a [SI]Street made of [MIm]gold
+    [SOLs]I WISH ONE [REs]DAY WE'LL RETURN [FAm]HOME
 
-    I watch in [LA]the fire and [DO]below, [SI]fire and [MIm]below,[LA DO]
+    I KNOW A [DOs]STREET MADE OF [SOLs]GOLD
 
-    [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below,[LA DO] [SI]fire and [MIm]below[LA DO SI]
+    I WATCH IN [DOm7]THE FIRE [FAm]AND [DOs]BELOW
 
-    [MIm LA DO SI (x2)]
+    [SOLs]I WISH ONE [REs]DAY WE'LL RETURN [FAm]HOME
+
+    I KNOW A [DOs]STREET MADE OF [SOLs]GOLD
+
+    I WATCH IN [DOm7]THE FIRE AND [FAm]BELOW, [DOs]FIRE AND [SOLs]BELOW[REs FAm]
+
+
+    [SOLsm]I wish one [DOs]day we'll return [MI]home
+
+    I know a [REs]Street made of [SOLsm]gold
+
+    I watch in [DOs]the fire and [MI]below, [REs]fire and below,
+
+    [SOLsm]I wish one [DOs]day we'll return [MI]home
+
+    I know a [REs]Street made of [SOLsm]gold
+
+    I watch in [DOs]the fire and [MI]below, [REs]fire and [SOLsm]below,[DOs MI]
+
+    [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below,[DOs MI] [REs]fire and [SOLsm]below[DOs MI REs]
+
+    [SOLsm DOs MI REs (x2)]
 ---
 
